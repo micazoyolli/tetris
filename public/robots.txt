@@ -1,3 +1,3 @@
 User-agent: *
-Allow: /tetris/
-Sitemap: https://micazoyolli.github.io/tetris/sitemap.xml
+Allow: /
+Sitemap: https://tetris.nadia.dev/sitemap.xml

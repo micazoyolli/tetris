@@ -6,7 +6,7 @@ Juego interactivo de Tetris con Canvas, TypeScript, niveles dinámicos y control
 
 ## 🌐 Demo
 
-[Tetris Demo](https://micazoyolli.github.io/tetris/)
+[Tetris Demo](https://tetris.nadia.dev/)
 
 ## 🛠️ Tecnologías
 
@@ -35,7 +35,7 @@ yarn preview
 yarn deploy
 ```
 
-Abre `http://localhost:5173/tetris/` para jugar en local.
+Abre `http://localhost:5173/` para jugar en local.
 
 ## 🗂️ Estructura del proyecto
 
@@ -51,7 +51,7 @@ src/
 
 Este proyecto se publica en GitHub Pages desde la rama `gh-pages`. El comando `yarn deploy` compila la aplicación, limpia archivos `.DS_Store` del build y publica `dist/` usando el CLI de Micazoyolli Foundation sin crear commits de despliegue en `main`.
 
-La configuración `base` de Vite debe conservar la subruta del repositorio: `/tetris/`.
+La aplicación utiliza la raíz `/` como `base` porque se publica en un dominio propio.
 
 ## 🧠 Funcionalidad
 
